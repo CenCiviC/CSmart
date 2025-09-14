@@ -1,0 +1,3 @@
+# CSmart mono repo
+
+WIP
